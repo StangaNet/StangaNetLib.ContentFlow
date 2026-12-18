@@ -1,7 +1,7 @@
 # StangaNetLib.ContentFlow
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.ContentFlow/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.ContentFlow/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.1.2-blue)
+![NuGet](https://img.shields.io/badge/nuget-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 Content lifecycle state machine for .NET: Draft → Pending → Approved → Published → Revoked, with an immutable review audit trail and a background scheduler for automatic publish/expiry. Built on [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core) (`Result`, `Guard`).
@@ -28,7 +28,7 @@ The package is hosted on **GitHub Packages** (pulls Core from the same feed).
 
 ```xml
 <!-- .csproj -->
-<PackageReference Include="StangaNetLib.ContentFlow" Version="1.1.2" />
+<PackageReference Include="StangaNetLib.ContentFlow" Version="2.0.0" />
 ```
 
 ## Supported frameworks
